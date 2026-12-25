@@ -1,0 +1,81 @@
+.github/workflows/release.yml
+  s_2b000b053d3ee6::t_efd754ef0e7aa9 1-76
+.gitignore
+  s_2b000b053d3ee6::t_09a425847a8f10 1-9
+.nvmrc
+  s_2b000b053d3ee6::t_42ebb1bb5867cc 1-2
+CHANGELOG.md
+  s_2b000b053d3ee6::t_97bab630817400 1-11
+README.md
+  s_2b000b053d3ee6::t_d7b4446d41d1a4 1-175
+build.ps1
+  s_2b000b053d3ee6::t_f50e5a0212f51c 1-28
+dev.ps1
+  s_2b000b053d3ee6::t_592d3380ee17cd 1-24
+go.mod
+  s_2b000b053d3ee6::t_779118f967b48e 1-11
+index.html
+  s_2b000b053d3ee6::t_0cb07939e2bb9c 1-14
+internal/desktop/launcher.go
+  s_2b000b053d3ee6::t_d0503d447ca68d 1-173
+internal/desktop/launcher_test.go
+  s_2b000b053d3ee6::t_0860a171555477 1-46
+internal/desktop/process_other.go
+  s_2b000b053d3ee6::t_861cd393e7833c 1-7
+internal/desktop/process_windows.go
+  s_2b000b053d3ee6::t_733b4696bdd223 1-12
+internal/desktop/resource_actions.go
+  s_2b000b053d3ee6::t_3e7c75bf8023c5 1-604
+internal/desktop/resource_types.go
+  s_2b000b053d3ee6::t_8ab33066ed7b06 1-72
+internal/desktop/resources.go
+  s_2b000b053d3ee6::t_5c40b90f0f317b 1-408
+internal/desktop/resources_test.go
+  s_2b000b053d3ee6::t_c5778eb38e6c97 1-125
+internal/desktop/rpc.go
+  s_2b000b053d3ee6::t_21240c94423837 1-211
+internal/desktop/rpc_test.go
+  s_2b000b053d3ee6::t_ac4fbfe4713199 1-73
+internal/desktop/service.go
+  s_2b000b053d3ee6::t_3460d728159cd8 1-556
+internal/desktop/store.go
+  s_2b000b053d3ee6::t_6c381d9ac57680 1-135
+internal/desktop/store_test.go
+  s_2b000b053d3ee6::t_42bc2b3afbeb7f 1-43
+internal/desktop/theme_test.go
+  s_2b000b053d3ee6::t_f55c0342e9d2d1 1-21
+internal/desktop/types.go
+  s_2b000b053d3ee6::t_1b07219db8cf17 1-75
+internal/desktop/updates.go
+  s_2b000b053d3ee6::t_cb78b49e533b0f 1-63
+legacy_data.go
+  s_2b000b053d3ee6::t_690b0a166a59b3 1-41
+legacy_data_test.go
+  s_2b000b053d3ee6::t_32083656afabe3 1-43
+main.go
+  s_2b000b053d3ee6::t_c611291952e2eb 1-87
+mygo.config.ts
+  s_2b000b053d3ee6::t_315277605920d5 1-46
+package.json
+  s_2b000b053d3ee6::t_4b63cef797adf3 1-34
+resources/icon.svg
+  s_2b000b053d3ee6::t_5b7a80187df74d 1-6
+src/App.test.ts
+  s_2b000b053d3ee6::t_b5b1e472df7afe 1-94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "4f4a9e038ad16e003168811f82e55acb58ac3820",
+  "prompts": {},
+  "sessions": {
+    "s_2b000b053d3ee6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7da-761f-7f12-bd8c-23372f86ce48",
+        "model": "kimi-k3.1-pro[1M]"
+      },
+      "human_author": "jiangxf <jiangxf@trip.com>"
+    }
+  }
+}
