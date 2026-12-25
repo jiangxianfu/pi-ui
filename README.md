@@ -2,6 +2,8 @@
 
 `pi-ui` 是基于 [Pi](https://github.com/earendil-works/pi) 官方 RPC 接口和 [MyGo](https://github.com/egoist/mygo) 的桌面客户端。应用层统一命名为 `pi-ui`，底层 Agent、CLI、RPC 和配置仍称为 `Pi`。Go 负责原生窗口、Pi 子进程和本地状态，React 负责与 Codex 桌面版相同布局风格的对话界面。
 
+![pi-ui 成品界面截图](./demo.png)
+
 ## 已实现
 
 - Codex 风格的深色三栏布局、项目分组、最近会话和会话搜索。
