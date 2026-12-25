@@ -1,0 +1,19 @@
+README.md
+  s_2b000b053d3ee6::t_fcbdbac27aba57 5-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "735c799b9b0b92b995741de9e47cd113aa1effd1",
+  "prompts": {},
+  "sessions": {
+    "s_2b000b053d3ee6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7da-761f-7f12-bd8c-23372f86ce48",
+        "model": "kr-gpt-5.6-sol[1M]"
+      },
+      "human_author": "jiangxf <jiangxf@trip.com>"
+    }
+  }
+}
