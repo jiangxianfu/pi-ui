@@ -1,0 +1,14 @@
+.github/workflows/release.yml
+  h_dd8d087cb4bd55 16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "f26249056374bdabda60dd5beca3e73d611f1bc4",
+  "prompts": {},
+  "humans": {
+    "h_dd8d087cb4bd55": {
+      "author": "jiangxf <jiangxf@trip.com>"
+    }
+  }
+}
