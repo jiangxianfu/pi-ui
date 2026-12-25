@@ -1,0 +1,27 @@
+src/components/Sidebar.tsx
+  h_dd8d087cb4bd55 88,141
+  s_2b000b053d3ee6::t_529f982185512a 79
+src/components/TitleBar.tsx
+  s_2b000b053d3ee6::t_529f982185512a 117
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "ad73c34f02787a41e2b6bc95a0c348dfbca9d8cc",
+  "prompts": {},
+  "humans": {
+    "h_dd8d087cb4bd55": {
+      "author": "jiangxf <jiangxf@trip.com>"
+    }
+  },
+  "sessions": {
+    "s_2b000b053d3ee6": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a7da-761f-7f12-bd8c-23372f86ce48",
+        "model": "kimi-k3.1-pro[1M]"
+      },
+      "human_author": "jiangxf <jiangxf@trip.com>"
+    }
+  }
+}
