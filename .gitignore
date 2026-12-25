@@ -1,0 +1,10 @@
+.cache/
+.mygo/
+build/
+dist/
+node_modules/
+*.local
+*.log
+/update/mygo-update.key
+
+/package-lock.json
